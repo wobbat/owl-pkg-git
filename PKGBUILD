@@ -8,16 +8,17 @@ url="https://github.com/wobbat/owl"
 license=('MIT')
 depends=()
 makedepends=('go')
-source=("$pkgname-$pkgver.tar.gz")
+options=('!debug')
+source=("$pkgname::git+$url.git")
 sha256sums=('SKIP')
 
 build() {
-    cd "$pkgname-$pkgver"
+    cd "$pkgname"
     go build -o owl cmd/owl/main.go
 }
 
 package() {
-    cd "$pkgname-$pkgver"
+    cd "$pkgname"
 
     # Install main binary
     install -Dm755 owl "$pkgdir/usr/bin/owl"
