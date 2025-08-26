@@ -1,0 +1,9 @@
+# Ignore everything
+*
+
+# Keep only these files tracked
+!.gitignore
+!PKGBUILD
+!.SRCINFO
+!build-package.sh
+

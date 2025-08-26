@@ -1,0 +1,15 @@
+pkgbase = owl
+	pkgdesc = A modern package manager and configuration system for Arch Linux
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/wobbat/owl
+	arch = x86_64
+	arch = i686
+	arch = armv7h
+	arch = aarch64
+	license = MIT
+	makedepends = go
+	source = owl-0.1.0.tar.gz
+	sha256sums = SKIP
+
+pkgname = owl
